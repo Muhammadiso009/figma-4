@@ -1,0 +1,28 @@
+nav{
+    display: flex;
+    align-items: center;
+    padding: 48px 140px;
+    justify-content: space-between;
+    font-family: sans-serif;
+    .links{
+        display: flex;
+        gap: 55px;
+        align-items: center;
+    }
+    a{
+font-weight: 400;
+font-size: 17px;
+line-height: 100%;
+letter-spacing: 0%;
+text-decoration: none;
+color: #212832;
+
+    }
+button{
+    padding: 9px 22px;
+    background: none;
+border-width: 1px;
+border-radius: 5px;
+
+}
+}
